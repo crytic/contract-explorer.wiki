@@ -1,2 +1,4 @@
 # Slither (Visual Studio Code Extension)
-This page is currently under construction
+This wiki is currently under construction
+
+- [Installation](../Installation)
