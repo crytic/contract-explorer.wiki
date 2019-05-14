@@ -19,4 +19,8 @@ In order to install the Slither extension for Visual Studio Code from source:
 - Clone this repository
 - Open the repository in Visual Studio Code
 - In the menu, click `Terminal -> New Terminal` and type `npm i` into the resulting terminal to install all dependencies.
-- You can now click F5 to create a new Visual Studio Code window where the extension will run in debug mode.
+- To run the extension in debug mode, you can simply click F5, creating a new Visual Studio Code window with the extension activated.
+- To run the extension in release mode:
+  - Ensure `vsce` is installed with `npm install -g vsce`
+  - Run the `vsce package` command within the Visual Studio Code terminal to create a VSIX package within the root of the repository directory. 
+  - VSIX files can then be installed in the Extensions tab of Visual Studio Code, under the `...` menu.
